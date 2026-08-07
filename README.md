@@ -1,5 +1,7 @@
 # OCR Pipeline Scripts
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21831849.svg)](https://doi.org/10.5281/zenodo.21831849)
+
 Scripts for a scanned-document OCR pipeline used across several Sanskrit/Buddhist/Pali
 text digitization projects. Standard flow for a non-born-digital PDF:
 
